@@ -1,0 +1,9 @@
+displacement_element,branch,driver,start_mm,U_mm,damage_at_probe,reaction_N,negative_directions_if_potential
+Q4,lower,history,3.59,3.596,0.42949077882,16562.939753,NA
+Q4,lower,current,3.59,3.596,0.4295014208,16562.940619,0
+Q4,higher,history,3.59,3.596,0.65364353685,16529.971609,NA
+Q4,higher,current,3.59,3.596,0.65152388168,16532.585337,1
+Q8,lower,history,6.94,6.9425,0.29538501831,17175.642659,NA
+Q8,lower,current,6.94,6.9425,0.29538544525,17175.642677,0
+Q8,higher,history,6.94,6.9425,0.41243778239,17151.02288,NA
+Q8,higher,current,6.94,6.9425,0.41225024869,17152.016711,1

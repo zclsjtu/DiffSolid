@@ -88,6 +88,30 @@ nav:
       - Phase-field fracture: theory/phase-field-fracture.md
   - Gallery:
       - gallery/index.md
+      - Fracture benchmarks:
+          - Overview: gallery/fracture/index.md
+          - Analytical checks:
+              - Profiles and unloading: gallery/fracture/profiles.md
+              - Localization and softening: gallery/fracture/localization.md
+          - Quasi-static fracture:
+              - Edge-notch tension and shear: gallery/fracture/edge-notch.md
+              - L-shaped concrete panel: gallery/fracture/l-panel.md
+              - Wedge splitting: gallery/fracture/wedge.md
+              - Notched concrete beam: gallery/fracture/three-point-bending.md
+          - Plasticity and ductile fracture:
+              - Plasticity and damage coupling: gallery/fracture/coupling.md
+              - Single-edge notch: gallery/fracture/ductile-notches.md
+              - Interacting notches: gallery/fracture/competing-cracks.md
+              - R13 tensile bar: gallery/fracture/notched-round-bar.md
+              - Two-hole bend bar: gallery/fracture/two-hole-bending.md
+              - Three-hole aluminium plate: gallery/fracture/aluminium.md
+              - Three-dimensional double notch: gallery/fracture/double-notch.md
+          - Rubber and gels:
+              - Tearing and notch size: gallery/fracture/rubber.md
+              - Dynamic gel fracture: gallery/fracture/gel-acceleration.md
+          - Dynamic plate fracture:
+              - Brittle branching: gallery/fracture/dynamic-branching.md
+              - Plasticity and branching: gallery/fracture/plastic-branching.md
       - Dynamic fracture: gallery/dynamic-fracture.md
       - Quasi-static phase-field fracture: gallery/quasi-static-pf-fracture.md
       - Volumetric locking: gallery/volumetric-locking.md

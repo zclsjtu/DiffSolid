@@ -5,9 +5,12 @@ title: Gallery
 <div class="ds-gallery-index" markdown="1">
 
 <p class="ds-gallery-index__lead">
-Curated benchmark figure sequences from validation and performance studies.
-Click a case for the full story; click any panel inside for full resolution.
+Explore fracture benchmarks, element formulations and solver performance. Click a figure for the full resolution.
 </p>
+<div class="ds-frac-access" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.55rem 1.05rem;padding:.95rem 0;margin:.55rem 0 1.5rem;font-size:.72rem">
+  <a style="font-size:.86rem;font-weight:600" href="fracture/">Fracture benchmarks →</a>
+  <span>Analytical checks, quasi-static cracks, plasticity, rubber and dynamics. Each study includes model parameters, numerical measurements and references.</span>
+</div>
 
 <div class="ds-gallery-cards">
 
@@ -55,7 +58,7 @@ Click a case for the full story; click any panel inside for full resolution.
 
 <p class="ds-gallery-index__note">
 Figures are for <strong>visualisation and portfolio purposes</strong> only — no solver source or full result archives.
-<a href="../quickstart.md">Quick Start</a> · <a href="../theory/index.md">Theory</a>
+<a href="../quickstart/">Quick Start</a> · <a href="../theory/">Theory</a>
 </p>
 
 </div>
