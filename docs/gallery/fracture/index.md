@@ -7,7 +7,7 @@ description: Analytical solutions, experiments and published computations for br
 
 <p class="ds-frac-intro" style="color:var(--ds-ink-soft);line-height:1.6;margin:0 0 .8rem">Choose a specimen to inspect its governing equations, loading, mesh, fracture fields and numerical measurements. Open any figure at full size or download the corresponding data tables.</p>
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">All galleries</a><a href="DiffSolid-Fracture-Benchmarks.pdf">Download the complete report (PDF)</a><a href="DiffSolid-Fracture-Data.zip" download>All numerical tables (ZIP)</a><span>17 studies · 5 topics</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">All galleries</a><a href="DiffSolid-Fracture-Benchmarks.pdf">Download the complete report (PDF)</a><a href="DiffSolid-Fracture-Data.zip" download>All numerical tables (ZIP)</a><span>18 studies · 5 topics</span></div>
 
 ## Analytical checks
 
@@ -52,6 +52,11 @@ description: Analytical solutions, experiments and published computations for br
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Notched concrete beam</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Bending failure with the published mesh and the experimental load envelope.</span>
   </a>
+  <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="three-holes/">
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">07</span>
+    <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Three-hole beam</span>
+    <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">A path-selection test with a lower hole competing against the middle hole.</span>
+  </a>
 </div>
 </div>
 
@@ -61,37 +66,37 @@ description: Analytical solutions, experiments and published computations for br
   <a class="ds-frac-topic__media" style="display:block;flex:1 0 10rem;background:white;padding:.38rem;border:1px solid var(--ds-line);margin-top:.22rem" href="two-hole-bending/"><img style="display:block;width:100%;height:auto;object-fit:contain;max-height:15rem" alt="Right and left paths, punch force and horizontal trace positions" src="images/hu-tpb-routes-thumb.webp" width="860" height="720" loading="lazy"></a>
 <div class="ds-frac-topic__links" style="flex:1.7 0 min(16rem,100%);display:flex;flex-direction:column">
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="coupling/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">07</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">08</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Plasticity and damage coupling</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Constitutive checks followed by a comparison on one common mesh.</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="ductile-notches/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">08</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">09</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Single-edge notch</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Changing the direction of the prescribed displacement in a ductile panel.</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="competing-cracks/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">09</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">10</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Interacting notches</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Circular notches, an I-shaped coupon and offset slits test competing paths.</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="notched-round-bar/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">10</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">11</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">R13 tensile bar</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">The load maximum, the onset criterion and a rapid loss of load capacity.</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="two-hole-bending/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">11</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">12</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Two-hole bend bar</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Which plastic wake becomes the first connected crack?</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="aluminium/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">12</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">13</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Three-hole aluminium plate</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Two finite-strain couplings for a specimen with successive failing ligaments.</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="double-notch/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">13</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">14</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Three-dimensional double notch</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Twelve sections show how plastic flow and degradation change the damaged zone.</span>
   </a>
@@ -104,12 +109,12 @@ description: Analytical solutions, experiments and published computations for br
   <a class="ds-frac-topic__media" style="display:block;flex:1 0 10rem;background:white;padding:.38rem;border:1px solid var(--ds-line);margin-top:.22rem" href="rubber/"><img style="display:block;width:100%;height:auto;object-fit:contain;max-height:15rem" alt="Crack advance in reference and deformed coordinates for a 12 mm notch" src="images/dent-motion-thumb.webp" width="860" height="612" loading="lazy"></a>
 <div class="ds-frac-topic__links" style="flex:1.7 0 min(16rem,100%);display:flex;flex-direction:column">
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="rubber/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">14</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">15</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Tearing and notch size</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">A far-field energy test and five double-edge-notched rubber sheets.</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="gel-acceleration/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">15</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">16</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Dynamic gel fracture</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">The speed of two accelerating tips in a prestretched neo-Hookean sheet.</span>
   </a>
@@ -122,12 +127,12 @@ description: Analytical solutions, experiments and published computations for br
   <a class="ds-frac-topic__media" style="display:block;flex:1 0 10rem;background:white;padding:.38rem;border:1px solid var(--ds-line);margin-top:.22rem" href="dynamic-branching/"><img style="display:block;width:100%;height:auto;object-fit:contain;max-height:15rem" alt="Brittle crack branching at three times and comparison with published observables" src="images/b12-branches-thumb.webp" width="860" height="790" loading="lazy"></a>
 <div class="ds-frac-topic__links" style="flex:1.7 0 min(16rem,100%);display:flex;flex-direction:column">
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="dynamic-branching/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">16</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">17</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Brittle branching</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Phase-field length conventions, branch positions, speed and crack-energy increments.</span>
   </a>
   <a style="display:grid;grid-template-columns:1.2rem 1fr;column-gap:.33rem;padding:.32rem 0 .58rem;border-bottom:1px solid var(--ds-line)" href="plastic-branching/">
-    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">17</span>
+    <span class="ds-frac-topic__number" style="font-size:.6rem;padding-top:.19rem;font-variant-numeric:tabular-nums;color:var(--ds-ink-soft)">18</span>
     <span class="ds-frac-topic__title" style="font-weight:600;font-size:.78rem;color:var(--ds-accent);line-height:1.4">Plasticity and branching</span>
     <span class="ds-frac-topic__desc" style="grid-column:2;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.46;margin-top:.16rem">Can plastic flow change a forked crack into a straight or turning crack?</span>
   </a>

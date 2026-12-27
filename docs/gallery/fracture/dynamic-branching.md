@@ -5,7 +5,7 @@ description: "Phase-field length conventions, branch positions, speed and crack-
 
 # Dynamic branching in a brittle plate
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>16 · Dynamic plate fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>17 · Dynamic plate fracture</span></div>
 
 A sudden tensile traction drives an initially horizontal crack into two branches. We compare the branch positions, propagation speed and energy history against [Borden et al. (2012)](https://doi.org/10.1016/j.cma.2012.01.008). Figure and equation numbers refer to the [open ICES report, Section 4.2 and Appendix A](https://www.oden.utexas.edu/media/reports/2011/1114.pdf#page=21).
 
@@ -58,7 +58,7 @@ Use uniform quadratic $C^1$ B-splines, nine Gauss points per span and consistent
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/b12-branches.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/b12-branches.webp" alt="Brittle crack branching at three times and comparison with published observables" width="2490" height="2287" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 16.1</span>Calculated damage fields and the fine-grid comparison. The fracture-energy curve uses the increment from the initialized precrack.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 17.1</span>Calculated damage fields and the fine-grid comparison. The fracture-energy curve uses the increment from the initialized precrack.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">
@@ -81,7 +81,7 @@ At 80 µs, take both damage ridges on $72\le x\le98$ mm. The fine-grid branches 
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/b12-speed3.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/b12-speed3.webp" alt="Crack-speed histories and sampling errors on three meshes" width="2490" height="2403" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 16.2</span>The intervals follow the time samples of the published curves. A moving front is measured on the upper branch.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 17.2</span>The intervals follow the time samples of the published curves. A moving front is measured on the upper branch.</figcaption>
 </figure>
 
 Over the full run the maximum damage at quadrature points on successively finer meshes is 1.03274, 1.00359 and 1.00173. Adding bounds $0\le d_A\le1$ to spline coefficients changes the final ridge RMS to 0.185 mm. The two $d>0.8$ sets have a Dice coefficient of 0.9989. These bounds control the range of the field. The tensile history still supplies the irreversibility treatment.

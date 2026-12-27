@@ -5,7 +5,7 @@ description: "The speed of two accelerating tips in a prestretched neo-Hookean s
 
 # Dynamic fracture of a stretched gel
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>15 · Rubber and gels</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>16 · Rubber and gels</span></div>
 
 A stationary notch is released into a strip with fixed boundary displacements. The energy stored in the stretched sheet accelerates the two crack tips. [Chen, Bouchbinder & Karma, supplementary Figs. S3–S4](https://arxiv.org/pdf/1707.03661#page=22) plot the speed of **one** tip against the **full** crack length. This test uses the straight acceleration regime of their simulations. The imposed reflection symmetries exclude later oscillations.
 
@@ -13,7 +13,7 @@ A stationary notch is released into a strip with fixed boundary displacements. T
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/chen2017-acceleration.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/chen2017-acceleration.webp" alt="Four loading levels, tip speed, and the reference and current crack-tip fields" width="2490" height="2205" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 15.1</span>Lines give computed lengths and velocities. Symbols sample Fig. S4 over the simulated lengths. The two lower views show the same material points at load ratio 4. The contour marks half damage. The colors display the loss of integrity, including the stretched layer within the opening.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 16.1</span>Lines give computed lengths and velocities. Symbols sample Fig. S4 over the simulated lengths. The two lower views show the same material points at load ratio 4. The contour marks half damage. The colors display the loss of integrity, including the stretched layer within the opening.</figcaption>
 </figure>
 
 ## Energy, momentum and the phase equation
@@ -123,12 +123,21 @@ The maximum energy imbalance, divided by the initial total energy, is $8.61\time
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/chen2017-limits.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/chen2017-limits.webp" alt="Displacement sensitivity and loss of element orientation" width="2490" height="1446" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 15.2</span>Left, maximum displacement difference through each column in the saved strip. Dashed lines locate the tip. Right, minimum center determinant at each output and the minimum over every preceding step in the half-step runs. The upper red line marks rejection outside the vertical scale. The lower cross marks a rejected minimum within an output interval.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 16.2</span>Left, maximum displacement difference through each column in the saved strip. Dashed lines locate the tip. Right, minimum center determinant at each output and the minimum over every preceding step in the half-step runs. The upper red line marks rejection outside the vertical scale. The lower cross marks a rejected minimum within an output interval.</figcaption>
 </figure>
 
 At $r=4$ and $t c_s/\xi=110.2059$, halving the step changes the phase in the strip by at most 0.000307. The maximum displacement change is $0.108\xi$. It occurs about $9.47\xi$ behind the tip where $\phi$ is only 0.024. Restricting the comparison to nodes with $\phi>0.9$ in both runs gives $0.000101\xi$ or less. At $r=6$ and $t c_s/\xi=63$ the corresponding maxima are $0.0208\xi$ and $0.0000472\xi$. Close tip histories can coexist with sensitivity in the heavily degraded wake.
 
-At $r=6$ the reported run stops at $a/H=0.382$. A separate longer run at the same step encountered strong compression behind the tip near $a/H=0.44$ and subsequently lost validity. The half-step run at $r=4$ fails in the interval $114.75408<t c_s/\xi\le115.10394$, near $a/H=0.669$. At $r=6$, the half-step run has a minimum center determinant of 0.7314 at $t c_s/\xi=77.70$. The minimum within the preceding 2,500 steps is $-0.02886$. A check restricted to saved endpoints would accept a block that contains a local inversion. The last row of each geometry table is flagged as rejected. The comparison covers acceleration up to the ranges in the table. It leaves the later instability and the fracture-energy inset of Fig. S4 open.
+## What output intervals can conceal
+
+<figure class="ds-frac-plot" style="margin:1.05rem auto 1.2rem;width:100%;display:block">
+  <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/chen2017-probe.webp" target="_blank" rel="noopener" title="Open full-size figure">
+    <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/chen2017-probe.webp" alt="Per-step center and corner determinants in a separate extended calculation" width="2490" height="848" loading="lazy" decoding="async">
+  </a>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 16.3</span>Left, minima on 80,000 consecutive steps. Open symbols sample the center minimum at output times. Right, the isolated center inversion within the final interval. These diagnostic samples lie beyond the comparison range of the acceleration experiment.</figcaption>
+</figure>
+
+At $r=6$ the reported run stops at $a/H=0.382$. A separate longer run at the same step encountered strong compression behind the tip near $a/H=0.44$ and subsequently lost validity. The half-step run at $r=4$ fails in the interval $114.75408<t c_s/\xi\le115.10394$, near $a/H=0.669$. At $r=6$, the half-step run has a minimum center determinant of 0.7314 at $t c_s/\xi=77.70$. The minimum within the preceding 2,500 steps is $-0.02886$. A check restricted to saved endpoints would accept a block that contains a local inversion. The last row of each geometry table is flagged as rejected. A replay of 80,000 successive increments from $t c_s/\xi=66.50$ reproduces all nine saved state components at the block boundaries. In that interval, a corner in the near-tip strip first becomes nonpositive at step 477,278. The cell centers detect just one inverted step, 554,757, at $t c_s/\xi=77.66598$. The minimum over the monitored corners is nonpositive on 2,789 steps. The comparison covers acceleration up to the ranges in the table. It leaves the later instability and the fracture-energy inset of Fig. S4 open.
 
 <div class="ds-frac-data" style="padding:.65rem .88rem;margin:1rem 0;background:var(--ds-surface);border:1px solid var(--ds-line);font-size:.69rem">
   <span>Numerical data · CSV</span>
@@ -146,6 +155,7 @@ At $r=6$ the reported run stops at $a/H=0.382$. A separate longer run at the sam
   <a style="display:block;padding:.18rem 0" href="../data/gel-band-6.csv" download>Wake at 6 <small>2,144 rows</small></a>
   <a style="display:block;padding:.18rem 0" href="../data/gel-monitor-4.csv" download>Geometry at 4 <small>330 rows</small></a>
   <a style="display:block;padding:.18rem 0" href="../data/gel-monitor-6.csv" download>Geometry at 6 <small>223 rows</small></a>
+  <a style="display:block;padding:.18rem 0" href="../data/gel-probe.csv" download>Every step in the replay <small>80,000 rows</small></a>
   <a style="display:block;padding:.18rem 0" href="../data/gel-six-beeman.csv" download>Beeman at 6 <small>159 rows</small></a>
 </div>
 

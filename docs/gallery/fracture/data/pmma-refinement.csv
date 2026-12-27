@@ -1,0 +1,3 @@
+coarse_CMOD_step_in,fine_CMOD_step_in,peak_difference_lbf,force_rms_lbf,relative_L2_damage,Linf_damage,lower_capacity,middle_capacity
+0.0006,0.0003,0.0001623192004,23.79883768,0.1056134169,0.2296634171,0,0.9959385845
+0.0003,0.00015,-13.42479804,24.17424552,0.2496406407,0.42254044,0,0.9962669547

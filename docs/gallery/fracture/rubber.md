@@ -5,7 +5,7 @@ description: "A far-field energy test and five double-edge-notched rubber sheets
 
 # Energy release and failure of rubber sheets
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>14 · Rubber and gels</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>15 · Rubber and gels</span></div>
 
 Two tests separate the far-field energy release from propagation through a ligament. The first measures the change in elastic energy at fixed stretch. The second compares five load curves and follows the crack in both material and spatial coordinates.
 
@@ -31,7 +31,7 @@ Here $\Pi$ is total stored energy. The difference uses two separately equilibrat
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/rubber-energy.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/rubber-energy.webp" alt="Energy release in a stretched rubber strip" width="2490" height="1021" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.1</span>The analytical limit depends on the stretch. Finite-length effects can persist under mesh refinement.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 15.1</span>The analytical limit depends on the stretch. Finite-length effects can persist under mesh refinement.</figcaption>
 </figure>
 
 This check uses the [Rivlin–Thomas tearing relation](https://doi.org/10.1002/pol.1953.120100303) and the elastic limit of the [long-strip setup in Section 3.1.1](https://arxiv.org/abs/2210.09075).
@@ -79,7 +79,7 @@ Use 192,000 bilinear elements per quarter, $h=0.05$ mm near the ligament, and $3
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/rubber-dent-c2.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/rubber-dent-c2.webp" alt="Five double-edge-notch load curves" width="2490" height="2118" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.2</span>Each curve uses the same material law and fixed lateral grip motion. Symbols follow the experimental data for the corresponding cut length.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 15.2</span>Each curve uses the same material law and fixed lateral grip motion. Symbols follow the experimental data for the corresponding cut length.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">
@@ -100,7 +100,7 @@ The experiment is due to [Hocine et al.](https://doi.org/10.1023/A:1020967429222
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/dent-motion.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/dent-motion.webp" alt="Crack advance in reference and deformed coordinates for a 12 mm notch" width="2490" height="1771" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.3</span>The same material damage is shown in two configurations. Deformation is drawn at its physical scale.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 15.3</span>The same material damage is shown in two configurations. Deformation is drawn at its physical scale.</figcaption>
 </figure>
 
 Increasing the cut length lowers the maximum load and the extension at failure. The symmetry constraints select a symmetric ligament failure. These tests assess load loss and large deformation under that condition.

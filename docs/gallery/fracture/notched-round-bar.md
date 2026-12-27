@@ -5,7 +5,7 @@ description: "The load maximum, the onset criterion and a rapid loss of load cap
 
 # R13 tensile bar and onset of damage
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>10 · Plasticity and ductile fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>11 · Plasticity and ductile fracture</span></div>
 
 The round bar ties the calibration of a finite-strain plasticity model to a measurable loss of load capacity. The force peak is close to the published value. Its position and the width of the descending branch reveal a separate difference. The reference is [Hu et al., Table 1 and Figs. 9–10](https://www.osti.gov/servlets/purl/1810373#page=21).
 
@@ -88,7 +88,7 @@ The center of the waist first reaches equality at $u_e\simeq1.27056$ mm with wei
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/hu-r13-response.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/hu-r13-response.webp" alt="R13 force, displacement, central radius and post-peak comparison" width="2490" height="2037" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.1</span>The last panel aligns the peaks to compare the rates of load loss. The first two panels retain the original displacement scale.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 11.1</span>The last panel aligns the peaks to compare the rates of load loss. The first two panels retain the original displacement scale.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">
@@ -107,7 +107,7 @@ The peak is low by 0.84%. Halving the limits moves it by 0.000074 mm, leaving th
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/hu-r13-meridian.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/hu-r13-meridian.webp" alt="Meridional slices at three fractions of the peak force" width="2490" height="1880" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.2</span>The left column uses reference positions and the right column uses actual deformed coordinates. The marked front is connected to the axis.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 11.2</span>The left column uses reference positions and the right column uses actual deformed coordinates. The marked front is connected to the axis.</figcaption>
 </figure>
 
 Use the reference-volume-weighted cell average of $J$ for the volumetric projection. At half of peak load the connected $d>0.8$ radius is 2.841 mm on 3,232 cells and 2.923 mm on 12,608 cells. The finer run loses admissible element geometry later in the drop. Only the coarse solution supplies the low-force field. The crack radii compare discretizations, since the source reports only the force trace.
@@ -131,7 +131,7 @@ Follow each descending curve from 90% to 10% of its own maximum force. Clip the 
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/hu-r13-rate.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/hu-r13-rate.webp" alt="Loss of load and dissipation across four rate products" width="2490" height="1002" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.3</span>At the two smallest rate products the drop spans nearly the same interval in displacement divided by the rate product.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 11.3</span>At the two smallest rate products the drop spans nearly the same interval in displacement divided by the rate product.</figcaption>
 </figure>
 
 At the smallest rate product, external work supplies about 0.0028% of the available energy during the drop. Phase viscosity absorbs about 51%. The absolute balance residual stays below 0.44% of the available energy in all four runs. These are quasi-static viscous calculations. Separating the loading rate from the viscosity requires additional observations, and assessing kinetic energy requires an inertial equation.

@@ -5,7 +5,7 @@ description: "Twelve sections show how plastic flow and degradation change the d
 
 # Plastic work and fracture of a double-notched plate
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>13 · Plasticity and ductile fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>14 · Plasticity and ductile fracture</span></div>
 
 A smooth net-stress curve can conceal two difficulties. The work that drives damage depends on which stress enters the plastic power. After the load drops, a step controller based on crack energy can suppress vibrations. The following comparisons separate the constitutive choice, the spatial distribution of damage and the time resolution of these oscillations.
 
@@ -42,7 +42,7 @@ Both runs retain the same yield surface. With $g_p=1$ this uniform test cannot d
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-borden-bound.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-borden-bound.webp" alt="Constitutive bound and two plastic work conventions" width="2490" height="1975" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.1</span>The lower panels normalize computed stress by the reference at the same strain. A bound above one excludes the corresponding reference value under the stated uniaxial assumptions.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.1</span>The lower panels normalize computed stress by the reference at the same strain. A bound above one excludes the corresponding reference value under the stated uniaxial assumptions.</figcaption>
 </figure>
 
 For a monotone homogeneous tensile test without triaxiality weighting let $T=\mathcal H+(W_p-W_0)_+$, where $\mathcal H$ is the maximum tensile elastic energy density. In equilibrium
@@ -99,7 +99,7 @@ $$
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/b16-iga16-safe.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/b16-iga16-safe.webp" alt="Sixteen stress histories with original sample points" width="2490" height="2071" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.2</span>The same strain axis is used for the numerical and reference curves. Crosses indicate a cutoff at the last positive checkpoint before an inverted region was detected.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.2</span>The same strain axis is used for the numerical and reference curves. Crosses indicate a cutoff at the last positive checkpoint before an inverted region was detected.</figcaption>
 </figure>
 
 Advance momentum with a consistent mass matrix and generalized alpha integration at $\rho_\infty=0$, followed by one history-driven phase solve per step. The displacement residual applies to the damage used in that solve. A separate check subdivides the rational spline mapping in Bernstein form and bounds its determinant throughout each span at stored states. Positive quadrature values alone can miss an inverted region.
@@ -112,7 +112,7 @@ All sixteen cases support a comparison down to 75% of peak on the descending bra
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/b16-twelve.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/b16-twelve.webp" alt="Twelve computed sections with threshold and elapsed time" width="2490" height="1709" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.3</span>Each column follows one threshold. Intact material has value one. The first row gives nominal strain. Times below it are measured from the first row of that column.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.3</span>Each column follows one threshold. Intact material has value one. The first row gives nominal strain. Times below it are measured from the first row of that column.</figcaption>
 </figure>
 
 The article omits the time and threshold of individual views in Figs. 12–13. For each column choose the threshold with the closest first-row spatial distribution and keep it for the two later sections. Match progression by mean damage, then remove the mean from both fields to compare spatial contrast. The resulting shape RMS differences range from 0.0031 to 0.0346. These are comparisons at comparable damage levels. They provide no independent validation of the event time.
@@ -125,7 +125,7 @@ At step 5,068 in the cubic 20 MPa case, the minimum determinant at the Gauss poi
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/b16-lobatto.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/b16-lobatto.webp" alt="Loss of orientation near a span corner, lower bounds and the stress drop under two integration rules" width="2490" height="677" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.4</span>Left, the minimum over corners and centers in a diagnostic replay. Middle, smallest sampled determinant and its conservative lower bound over all spans in blocks of 50 Lobatto steps. Right, the cross ends the Gauss curve. Circles indicate reference values from Fig. 11.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.4</span>Left, the minimum over corners and centers in a diagnostic replay. Middle, smallest sampled determinant and its conservative lower bound over all spans in blocks of 50 Lobatto steps. Right, the cross ends the Gauss curve. Circles indicate reference values from Fig. 11.</figcaption>
 </figure>
 
 Repeat from the unloaded state with four Gauss–Lobatto points per direction, including the endpoints. Both rules integrate degree-five polynomials exactly in one dimension. The nonlinear integrands differ at the sampled locations. The mesh, material, loading and time controller are unchanged. All 6,156 accepted increments have a positive lower bound on $J$, with no rejection by the added geometry test. The peak stress is 375.02 MPa and the nominal strain at half load after the peak is 0.55523%. The corresponding deviations from Fig. 11 are 0.045% and 0.123%.
@@ -138,16 +138,17 @@ The quadratic case at $W_0=20$ MPa without T reaches 5% of peak with $d_{\max}\g
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/b16-time.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/b16-time.webp" alt="Post-drop stress, adaptive step, kinetic energy and mean section damage" width="2490" height="1904" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.5</span>All runs share one physical clock. With only energy control the last 240 microseconds contain six increments. A small crack-energy increment can coexist with continuing vibrations.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 14.5</span>All runs share one physical clock. With only energy control the last 240 microseconds contain six increments. A small crack-energy increment can coexist with continuing vibrations.</figcaption>
 </figure>
 
-At 480 microseconds the section mean is 0.9581 under energy control and 0.9787 at a 0.25 microsecond cap. Over this window their stress histories differ by 29.78 MPa RMS. Between caps of 0.5 and 0.25 microseconds the final section differs by only 0.00032 RMS while the stress history differs by 3.49 MPa RMS. A check of the final crack cannot establish the accuracy of a transient waveform.
+At 480 microseconds, energy control gives a mean section damage of 0.9581. A cap of 0.125 microseconds gives 0.9788. Their stress histories differ by 29.86 MPa RMS. Reducing the cap from 0.5 to 0.25 and then to 0.125 microseconds decreases successive stress differences from 3.49 to 1.96 MPa RMS. The corresponding final section differences fall from 0.00032 to 0.00011 RMS across 15,145 stations. The last pair differs by 0.10 MPa RMS over the first 60 microseconds and 2.50 MPa over the last 240. Agreement at the final section alone misses the accumulated waveform error.
 
 <div class="ds-frac-data" style="padding:.65rem .88rem;margin:1rem 0;background:var(--ds-surface);border:1px solid var(--ds-line);font-size:.69rem">
   <span>Numerical data · CSV</span>
   <a style="display:block;padding:.18rem 0" href="../data/borden16-stress.csv" download>Sixteen sampled stress histories <small>8,724 rows</small></a>
   <a style="display:block;padding:.18rem 0" href="../data/borden16-sections.csv" download>Times and field comparisons <small>12 rows</small></a>
-  <a style="display:block;padding:.18rem 0" href="../data/borden16-drop.csv" download>Post-drop time histories <small>9,051 rows</small></a>
+  <a style="display:block;padding:.18rem 0" href="../data/borden16-drop.csv" download>Post-drop time histories <small>13,887 rows</small></a>
+  <a style="display:block;padding:.18rem 0" href="../data/borden16-final.csv" download>Section damage at 480 microseconds <small>15,145 rows</small></a>
   <a style="display:block;padding:.18rem 0" href="../data/borden16-geometry.csv" download>Gauss geometry check <small>80 rows</small></a>
   <a style="display:block;padding:.18rem 0" href="../data/borden16-lobatto.csv" download>Lobatto calculation <small>6,156 rows</small></a>
 </div>

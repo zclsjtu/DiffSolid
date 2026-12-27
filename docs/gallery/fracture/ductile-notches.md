@@ -5,7 +5,7 @@ description: "Changing the direction of the prescribed displacement in a ductile
 
 # Oblique loading of a ductile notched plate
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>08 · Plasticity and ductile fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>09 · Plasticity and ductile fracture</span></div>
 
 A horizontal slit in a square plate gives three distinct tests of the loading convention in [Ambati, Gerasimov & De Lorenzis, Figs. 24–28](https://doi.org/10.1007/s00466-015-1151-4). Horizontal and vertical end translations give nearly horizontal damage bands. Combined translation turns the band upward. This last case also illustrates why force projection and displacement normalization should be documented alongside a contour plot.
 
@@ -57,7 +57,7 @@ The exponent is updated with plastic flow. A maximum history of tensile energy a
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-ambati-loading.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-ambati-loading.webp" alt="Three projected load curves and the Cartesian components for oblique loading" width="2490" height="2018" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.1</span>The markers locate the reference stages. The fourth panel compares the oblique curve with both components and the work-conjugate projection.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.1</span>The markers locate the reference stages. The fourth panel compares the oblique curve with both components and the work-conjugate projection.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">
@@ -74,21 +74,21 @@ The exponent is updated with plastic flow. A maximum history of tensile energy a
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-ambati-fields-90.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-ambati-fields-90.webp" alt="Vertical loading, plastic strain and damage" width="2490" height="1619" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.2</span>Vertical end displacement. The high-strain zones emanating from the tip extend beyond the narrow damage band. Compare with Fig. 25.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.2</span>Vertical end displacement. The high-strain zones emanating from the tip extend beyond the narrow damage band. Compare with Fig. 25.</figcaption>
 </figure>
 
 <figure class="ds-frac-plot" style="margin:1.05rem auto 1.2rem;width:100%;display:block">
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-ambati-fields-0.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-ambati-fields-0.webp" alt="Horizontal loading, plastic strain and damage" width="2490" height="1619" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.3</span>Horizontal end displacement. The damage trace stays close to the original slit line and drops slightly toward the far edge. Compare with Fig. 26.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.3</span>Horizontal end displacement. The damage trace stays close to the original slit line and drops slightly toward the far edge. Compare with Fig. 26.</figcaption>
 </figure>
 
 <figure class="ds-frac-plot" style="margin:1.05rem auto 1.2rem;width:100%;display:block">
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-ambati-fields-45.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-ambati-fields-45.webp" alt="Inclined loading, plastic strain and damage" width="2490" height="1619" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.4</span>Oblique translation. The plastic zone extends diagonally upward while the narrow damage band curves toward the right edge. Compare with Fig. 27.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.4</span>Oblique translation. The plastic zone extends diagonally upward while the narrow damage band curves toward the right edge. Compare with Fig. 27.</figcaption>
 </figure>
 
 ## How much does the trace change?
@@ -99,7 +99,7 @@ On the undeformed grid compute the weighted center of each vertical column with 
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-ambati-diagnostics.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-ambati-diagnostics.webp" alt="Elastic slopes, trace comparison, offsets and work" width="2490" height="2071" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.5</span>The low slope of the oblique reference appears before plastic flow localizes. The last panel compares area under the published force curve, computed boundary work and the accumulated plastic work.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.5</span>The low slope of the oblique reference appears before plastic flow localizes. The last panel compares area under the published force curve, computed boundary work and the accumulated plastic work.</figcaption>
 </figure>
 
 In the elastic limit, reflection about the slit followed by a rigid translation reverses the horizontal relative displacement while preserving the opening. The reduced end stiffness therefore has no horizontal–vertical cross term. A uniform 45° translation gives $K_{45}=(K_0+K_{90})/2$. The computed initial slope is 79.32 kN/mm, close to 79.42 kN/mm inferred from the two axial curves. The oblique reference reads about 12.22 kN/mm. The path direction is reproduced. The force comparison for oblique loading remains unresolved under this definition of $U$ and $F$.

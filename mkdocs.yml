@@ -98,6 +98,7 @@ nav:
               - L-shaped concrete panel: gallery/fracture/l-panel.md
               - Wedge splitting: gallery/fracture/wedge.md
               - Notched concrete beam: gallery/fracture/three-point-bending.md
+              - Three-hole beam: gallery/fracture/three-holes.md
           - Plasticity and ductile fracture:
               - Plasticity and damage coupling: gallery/fracture/coupling.md
               - Single-edge notch: gallery/fracture/ductile-notches.md

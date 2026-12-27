@@ -5,7 +5,7 @@ description: "Two finite-strain couplings for a specimen with successive failing
 
 # Two successive cracks in an aluminium plate
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>12 · Plasticity and ductile fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>13 · Plasticity and ductile fracture</span></div>
 
 A crack joins the starting notch to the middle hole. A second crack leaves the other side of that hole and grows to the right. This sequence tests the competition between two nearby ligaments, the pause between failures and the subsequent load loss. The comparisons use the Al-5052 H34 specimen of [Ambati, Kruse & De Lorenzis, Figs. 20–23](https://doi.org/10.1007/s00466-015-1225-3) and [Hu et al., Figs. 20–21](https://www.osti.gov/servlets/purl/1810373#page=26). The two studies share experimental evidence. Their aluminium geometry differs from the original steel and titanium Sandia challenges.
 
@@ -13,7 +13,7 @@ A crack joins the starting notch to the middle hole. A second crack leaves the o
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/ambati16-plate-m2.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/ambati16-plate-m2.webp" alt="Deformed plate at three pin openings" width="2490" height="1312" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 12.1</span>Deformed top surface for the quadratic strain exponent. The white gap includes displacement of the lips and omission of strongly degraded cells. It depends on the display threshold.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.1</span>Deformed top surface for the quadratic strain exponent. The white gap includes displacement of the lips and omission of strongly degraded cells. It depends on the display threshold.</figcaption>
 </figure>
 
 ## Geometry, loading and observables
@@ -87,7 +87,7 @@ Use $G_c=360$ N/mm and $\ell=0.30$ mm. In the convention $G_c(d^2/L+L\lvert\nabl
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/ambati16-paths.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/ambati16-paths.webp" alt="Force versus opening and centerlines in the second ligament" width="2490" height="1726" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 12.2</span>The upper row compares reactions to the original curves for each exponent. In the lower row the last point of a trace measures extension. Vertical separation over a shared interval measures path change.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.2</span>The upper row compares reactions to the original curves for each exponent. In the lower row the last point of a trace measures extension. Vertical separation over a shared interval measures path change.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">
@@ -122,7 +122,7 @@ The elastic degradation is $10^{-8}+(1-10^{-8})(1-d)^2/[(1-d)^2+m_Ld(1+d)]$, wit
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/hu-aluminium.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/hu-aluminium.webp" alt="Damage, pin force and rightward advance for two threshold choices" width="2490" height="2577" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 12.3</span>At identical openings the directly specified threshold gives an earlier second crack. A connected front is measured from the right rim of C on the outer face.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 13.3</span>At identical openings the directly specified threshold gives an earlier second crack. A connected front is measured from the right rim of C on the outer face.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">

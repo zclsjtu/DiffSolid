@@ -5,7 +5,7 @@ description: "Constitutive checks followed by a comparison on one common mesh."
 
 # Where plastic flow enters a fracture model
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>07 · Plasticity and ductile fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>08 · Plasticity and ductile fracture</span></div>
 
 In a ductile phase-field calculation plastic flow can change the elastic stiffness, the yield stress, the fracture resistance or the energy driving damage. Start with homogeneous states for which the stress and the phase equation can be evaluated independently. Then change the coupling on the same notched mesh. The last comparison is a controlled numerical experiment. Its seven curves share one geometry and do not represent seven independent literature validations.
 
@@ -29,7 +29,7 @@ Use $E=68{,}800$, $Y=320$ and $H=688$ MPa. The transverse strains in the three-d
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-alessi-response.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-alessi-response.webp" alt="Uniform response, length interpretation and staggered return error" width="2490" height="1785" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 7.1</span>The final two panels distinguish the reaction at the displacement solve from the stress after updating damage. A one-pass result can follow a published curve while the updated point still violates yield consistency.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.1</span>The final two panels distinguish the reaction at the displacement solve from the stress after updating damage. A one-pass result can follow a published curve while the updated point still violates yield consistency.</figcaption>
 </figure>
 
 With $L=10/30$ mm the printed $138$ MPa m gives $R=414{,}000$ MPa. Interpreting the input as 138 N/mm gives 414 MPa. With the latter toughness and the doubled length convention of [Ambati et al., Eq. (16)](https://doi.org/10.1007/s00466-015-1151-4), $R=207$ MPa. These are separate interpretations. At $R=207$ MPa and $a_c=0.025$, the equilibrated peak is 385.98 MPa. A single alternating sweep at strain increments of 0.001 yields 389.46 MPa and a return mismatch of 25.83 MPa. The force and the updated internal variables must be checked in the same state.
@@ -62,7 +62,7 @@ $$
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-shear.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-shear.webp" alt="Simple-shear stress, damage, plastic flow and lag errors" width="2490" height="1933" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 7.2</span>The uniform solution is evaluated at 10,001 strains. Eleven states are also checked by assembling the same affine field on 40,000 bilinear quadrilaterals.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.2</span>The uniform solution is evaluated at 10,001 strains. Eleven states are also checked by assembling the same affine field on 40,000 bilinear quadrilaterals.</figcaption>
 </figure>
 
 The elastic peak is 3,479.57 MPa. For yield strengths of 2,000, 1,000 and 500 MPa the computed peaks are 2,040.59, 1,106.66 and 699.91 MPa. These checks exercise the three-dimensional return map and the reaction assembled on a unit square.
@@ -106,14 +106,14 @@ The default surface density is $G_c(d^2/L+L\lvert\nabla d\rvert^2)/2$. The varia
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-panel-force.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-panel-force.webp" alt="Reaction and maximum damage under identical loading" width="2490" height="1869" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 7.3</span>Models with similar peak loads can lose strength over quite different increments. The elastic-drive variant retains 44% of its peak reaction at 1.5 mm.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.3</span>Models with similar peak loads can lose strength over quite different increments. The elastic-drive variant retains 44% of its peak reaction at 1.5 mm.</figcaption>
 </figure>
 
 <figure class="ds-frac-plot" style="margin:1.05rem auto 1.2rem;width:100%;display:block">
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/j2-panel-fields.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/j2-panel-fields.webp" alt="Damage and plastic strain for seven settings on one mesh" width="1767" height="2801" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 7.4</span>Only the first three columns compare identical displacements. The final column records the last saved state of each run. High values of local plastic strain in heavily damaged cells are outside the small-strain range.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 8.4</span>Only the first three columns compare identical displacements. The final column records the last saved state of each run. High values of local plastic strain in heavily damaged cells are outside the small-strain range.</figcaption>
 </figure>
 
 <div class="ds-frac-data" style="padding:.65rem .88rem;margin:1rem 0;background:var(--ds-surface);border:1px solid var(--ds-line);font-size:.69rem">

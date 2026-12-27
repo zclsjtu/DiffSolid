@@ -5,7 +5,7 @@ description: "Circular notches, an I-shaped coupon and offset slits test competi
 
 # Interacting notches and competing equilibria
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>09 · Plasticity and ductile fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>10 · Plasticity and ductile fracture</span></div>
 
 In the ductile plates of [Ambati, Gerasimov & De Lorenzis (2015), Figs. 6–23](https://doi.org/10.1007/s00466-015-1151-4) the net section, plastic zone and initial defect compete. The examples examine three different questions. Which regions lose stiffness first? When does the last ligament stop carrying load? Can different equilibrium states satisfy the same displacement constraint?
 
@@ -33,7 +33,7 @@ The strip is 18 mm wide and 50 mm high. Place semicircles at $(\pm9,0)$ with the
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/a15-r25.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/a15-r25.webp" alt="Equivalent plastic strain and damage near the two smaller notches" width="2490" height="1723" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.1</span>Rows one and two use standard Q4. Rows three and four use mean dilatation. At the middle opening the second solution retains a load-bearing ligament.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.1</span>Rows one and two use standard Q4. Rows three and four use mean dilatation. At the middle opening the second solution retains a load-bearing ligament.</figcaption>
 </figure>
 
 For the small radius change only the treatment of volume strain. In the mean-dilatation calculation, replace the spherical part of the three-dimensional embedded strain by its element average, retaining the deviatoric field. The same end values of $s$, including zero, are available in both runs.
@@ -55,14 +55,14 @@ The post-peak interval distinguishes these discretizations more strongly than th
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/a15-radii.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/a15-radii.webp" alt="Reaction versus displacement for the two notch radii" width="2490" height="988" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.2</span>Left, the plastic volume constraint changes the loss of load. Right, the three exponents change the opening at which load drops sharply. The symbols sample Fig. 23.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.2</span>Left, the plastic volume constraint changes the loss of load. Right, the three exponents change the opening at which load drops sharply. The symbols sample Fig. 23.</figcaption>
 </figure>
 
 <figure class="ds-frac-plot" style="margin:1.05rem auto 1.2rem;width:100%;display:block">
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/a15-r5.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/a15-r5.webp" alt="Plastic localization and final damage for three exponents" width="2490" height="995" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.3</span>The views show the final accepted state for each exponent. Both strain and damage share fixed scales within their own rows.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.3</span>The views show the final accepted state for each exponent. Both strain and damage share fixed scales within their own rows.</figcaption>
 </figure>
 
 For the larger radius the baseline peak is 4.665 kN, compared with 4.710 kN. The principal drop occurs near 0.796 mm. The displayed runs use $s_{\min}=10^{-8}$. Varying $m$ is a constitutive sensitivity test. The slant of the last band is sensitive to the selected equilibrium branch.
@@ -75,7 +75,7 @@ Move the two centers to $(-9,5)$ and $(9,-5)$ mm and retain the 2.5 mm radius. T
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/a15-offset.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/a15-offset.webp" alt="Offset notches at one terminal opening for two increment limits" width="2490" height="2354" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.4</span>Equivalent plastic strain above and damage below at 0.87 mm. A diagonal ligament and a path with a nearly vertical segment produce similar load maxima.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.4</span>Equivalent plastic strain above and damage below at 0.87 mm. A diagonal ligament and a path with a nearly vertical segment produce similar load maxima.</figcaption>
 </figure>
 
 Both peaks are 6.043 kN, compared with 6.045 kN in Fig. 16. The first post-peak half-load crossings are near 0.643 and 0.512 mm, earlier than the published 0.814 mm. The second path has a pronounced kink. These runs do not establish a converged pathway. In a separate fixed-history test, changing only the initial iterate at the same opening gave two load-bearing solutions and one separated solution. The residual alone cannot tell which branch a specimen will follow.
@@ -88,7 +88,7 @@ The coupon height is 140 mm. End blocks measure $60\times20$ mm and the straight
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/a15-coupon.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/a15-coupon.webp" alt="Force and damage for an I-shaped coupon" width="2490" height="1783" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.5</span>The variable exponent promotes damage in the central strip. The fixed exponent allows damage at the shoulder. Each view uses a 42 mm square in reference coordinates. The ordinates indicate the part of the coupon shown.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.5</span>The variable exponent promotes damage in the central strip. The fixed exponent allows damage at the shoulder. Each view uses a 42 mm square in reference coordinates. The ordinates indicate the part of the coupon shown.</figcaption>
 </figure>
 
 On the 8,788-element mesh the variable-exponent peak is 16.92 kN and the fixed-exponent peak is 16.56 kN. Figure 8 gives 17.09 and 17.53 kN. For the fixed law the load drops at 3.60 mm, far earlier than the reported 6.98 mm. Refinement changes the central crack in the variable-exponent model. The onset region is a more robust observation here than the final trace.
@@ -114,7 +114,7 @@ to the trial energy density. Include the crack surface term and take the second 
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/i-two-states.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/i-two-states.webp" alt="Lower and higher damage equilibria and directional energy changes" width="2490" height="1622" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 9.6</span>Each row uses the same old state for both equilibria. The displacement elements are Q4 above and Q8 below, with Q4 damage in both. The probes lie at the circled nodes.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 10.6</span>Each row uses the same old state for both equilibria. The displacement elements are Q4 above and Q8 below, with Q4 damage in both. The probes lie at the circled nodes.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">

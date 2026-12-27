@@ -5,7 +5,7 @@ description: "Which plastic wake becomes the first connected crack?"
 
 # Competing ligaments in three-point bending
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>11 · Plasticity and ductile fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>12 · Plasticity and ductile fracture</span></div>
 
 Two plastic wakes leave the lower notch. Only one of them carries the first connected crack. This test asks which hole the crack reaches first and how closely the curved band follows the published trace. The two targets are the right route in [Hu et al., Fig. 14a](https://www.osti.gov/servlets/purl/1810373#page=24) and the left route in [Fig. 13e](https://www.osti.gov/servlets/purl/1810373#page=23).
 
@@ -13,7 +13,7 @@ Two plastic wakes leave the lower notch. Only one of them carries the first conn
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/hu-tpb-geometry.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/hu-tpb-geometry.webp" alt="Three-point bend specimen with competing holes" width="2490" height="547" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 11.1</span>The magnified region contains both ligaments. The initial body has a semicircular notch and two through holes.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 12.1</span>The magnified region contains both ligaments. The initial body has a semicircular notch and two through holes.</figcaption>
 </figure>
 
 ## Specimen and supports
@@ -62,7 +62,7 @@ For continuous piecewise linear damage, every nonempty strict superlevel set in 
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/hu-tpb-routes.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/hu-tpb-routes.webp" alt="Right and left paths, punch force and horizontal trace positions" width="2490" height="2085" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 11.2</span>Black contours mark the damage threshold. Squares repeat the left run with tighter increment limits. Open circles in the trace plot are sampled from the two published paths.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 12.2</span>Black contours mark the damage threshold. Squares repeat the left run with tighter increment limits. Open circles in the trace plot are sampled from the two published paths.</figcaption>
 </figure>
 
 <div markdown="1" style="display:block;overflow:auto hidden;max-width:100%;position:relative;padding:.1rem 0">

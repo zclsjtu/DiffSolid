@@ -5,7 +5,7 @@ description: "Can plastic flow change a forked crack into a straight or turning 
 
 # Dynamic branching and plastic deflection
 
-<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>17 · Dynamic plate fracture</span></div>
+<div class="ds-frac-strip" style="border-block:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.65rem 0;margin:.6rem 0 1rem;font-size:.69rem"><a href="../">Fracture benchmarks</a><a href="../DiffSolid-Fracture-Benchmarks.pdf">Full report (PDF)</a><span>18 · Dynamic plate fracture</span></div>
 
 An elastic crack and an elastoplastic crack can reach almost the same horizontal position and leave very different fracture patterns. The comparison uses [Molnár et al. (2020), Section 4.1 and Fig. 7](https://molnar-research.com/articles/Molnar_2020_CMAME.pdf#page=11). All three cases have identical plate geometry, slit, mesh and applied tractions.
 
@@ -68,7 +68,7 @@ The first two advances differ by 0.64 mm while the spans differ by a factor of a
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/m20-regimes.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/m20-regimes.webp" alt="Elastic fork, nearly horizontal plastic crack and vertical deflection on the same plate" width="2490" height="2384" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 17.1</span>Three material responses at common physical times. The traces measure the horizontal and vertical extents of the connected damage band.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 18.1</span>Three material responses at common physical times. The traces measure the horizontal and vertical extents of the connected damage band.</figcaption>
 </figure>
 
 ## Comparison with the printed paths
@@ -85,7 +85,7 @@ Local edge damage can start before the crack from the center arrives. For a load
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/m20-edge.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/m20-edge.webp" alt="Damage at an edge and along the route from the slit, at three resolutions" width="2490" height="1581" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 17.2</span>The upper and lower rows track the two loaded edges for the 2 MPa material. Circles denote the first sampled value above 0.9. The median edge length refers to the outer band traversed by the turning crack.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 18.2</span>The upper and lower rows track the two loaded edges for the 2 MPa material. Circles denote the first sampled value above 0.9. The median edge length refers to the outer band traversed by the turning crack.</figcaption>
 </figure>
 
 In the outer band $45<X<66$ mm and $\lvert Y\rvert\ge10$ mm, the median element edge decreases from about 0.48 to 0.13 mm. All three meshes have a median near-tip edge close to 0.13 mm. The two finer outer bands are obtained with different distributions of refinement. Each pair of times lists the top edge first. The sampling interval is 1 µs.
@@ -124,7 +124,7 @@ for all nodal $w$ between those bounds. An active-set solve enforces the inequal
   <a style="display:block;padding:.28rem;background:white;border:1px solid var(--ds-line);cursor:zoom-in" href="../images/m20-constraint.webp" target="_blank" rel="noopener" title="Open full-size figure">
     <img style="display:block;width:100%;height:auto;max-height:40rem;object-fit:contain" src="../images/m20-constraint.webp" alt="Matched damage fields with and without explicit bounds and connectivity to the two edges" width="2490" height="1193" loading="lazy" decoding="async">
   </a>
-  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 17.3</span>The fields at 80 microseconds use identical axes and a common display range. The graphs retain the capacity of the strongest connected path to each loaded edge. Circles mark the first sample above 0.9.</figcaption>
+  <figcaption style="text-align:left;max-width:none;color:var(--ds-ink-soft);font-size:.68rem;line-height:1.5;font-style:normal;margin:.42rem 0 0"><span style="font-weight:600;color:var(--ds-accent);padding-right:.4rem">Fig. 18.3</span>The fields at 80 microseconds use identical axes and a common display range. The graphs retain the capacity of the strongest connected path to each loaded edge. Circles mark the first sample above 0.9.</figcaption>
 </figure>
 
 At 80 µs the largest difference between nodal solutions is 0.1163. Both connected components extend 10.57 mm past the original tip and span 37.11 mm at level 0.9. Adding the bounds preserves the first sampled arrival at each loaded edge, 79 and 81 µs. Here the visible route is insensitive to this correction even though the local phase values differ. The comparison addresses the path and arrival sequence. The small-strain plastic model is unsuitable for interpreting the very large strains inside nearly separated cells.
